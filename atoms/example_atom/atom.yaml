@@ -1,0 +1,5 @@
+version: '0.7'
+kind: Atom
+name: example_atom
+description: Example atom demonstrating AINA structure
+dependencies: []

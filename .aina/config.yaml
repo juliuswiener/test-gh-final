@@ -1,0 +1,4 @@
+version: '0.7'
+templates:
+  default_mode: minimal
+  rules_dir: .aina/templates/rules

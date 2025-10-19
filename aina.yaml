@@ -1,0 +1,24 @@
+version: '0.7'
+project:
+  name: test-gh-final
+  language: python
+  description: Final test of GitHub integration
+structure:
+  atoms_dir: atoms
+  features_dir: features
+  docs_dir: dev_docs
+  scripts_dir: scripts
+validation:
+  strict_mode: true
+  enforce_limits:
+    on_edit: true
+    on_commit: true
+velocity:
+  stuck_detection:
+    enabled: true
+    consecutive_failures: 15
+    total_iterations: 60
+  health_thresholds:
+    green: 0.8
+    yellow: 0.6
+    red: 0.4
